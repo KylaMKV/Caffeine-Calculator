@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffeine Calculator: Popup</title>
+</head>
+<body>
+    <h1>Select caffeine amount.</h1>
+    <h2>Input a custom amount or choose from a list of drinks.</h2>
+    <select name="" id="drinkselect" onchange="itemchanged()">
+        <option value="owo (120)">owo (120mg)</option>
+        <option value="custom">custom</option>
+    </select>
+    <input type="text" id="customamount" placeholder="120" disabled> <label>mg</label>
+    <br>
+    <!-- <label for="timestart">Time started drinking: </label> -->
+    <!-- <input type="time" id="timestart"> -->
+    <!-- <br> -->
+    <label for="timeend">Time stopped drinking: </label>
+    <input type="time" id="timeend">
+    <button onclick="finish()" id="additem">Add Item</button>
+    
+</body>
+</html>
+
+<style>
+#additem {
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+}
+</style>
+
+
+<script src="popup.js"></script>

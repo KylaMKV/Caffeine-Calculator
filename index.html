@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffeine Calculator</title>
+</head>
+<body>
+    <h1>Caffeine Calculator</h1>
+    <h2>Calculate approximately how much caffeine is still in your body.</h2>
+    <p>Total: </p> <label id="total"></label>
+    <div id="items">
+        <button class="items" onclick="additem()">+</button>
+    </div>
+</body>
+</html>
+<script src="index.js"></script>
+<style>
+
+.items {
+    width: 200px;
+    height: 100px;
+    background-color: #fff;
+    border: solid gray 1px;
+}
+
+#cover {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    background-color: rgba(0,0,0,0.6)
+}
+
+#popup {
+    width: 60%;
+    height: 60%;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+}
+
+</style>
